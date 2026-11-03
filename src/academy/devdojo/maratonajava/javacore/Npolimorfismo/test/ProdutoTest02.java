@@ -1,7 +1,6 @@
 package academy.devdojo.maratonajava.javacore.Npolimorfismo.test;
 
 import academy.devdojo.maratonajava.javacore.Npolimorfismo.dominio.*;
-import academy.devdojo.maratonajava.javacore.Npolimorfismo.servico.*;
 
 
 public class ProdutoTest02 {
@@ -12,7 +11,7 @@ public class ProdutoTest02 {
 		System.out.println(produto.getValor());
 		System.out.println(produto.calcularImposto());		
 		System.out.println("---------------");
-		Produto produto2 = new Computador("Americano",20);
+		Produto produto2 = new Tomate("Americano",20);
 		System.out.println(produto2.getNome());
 		System.out.println(produto2.getValor());
 		System.out.println(produto2.calcularImposto());	
